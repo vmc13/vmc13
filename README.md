@@ -1,12 +1,10 @@
 <h1 align="center">Hi there! I'm Victória! <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50"></h1>
 
 <p align="center">
-  I’m a curious pupil about the area of systems development. I am always looking for new experiences and learning.
+  Software engineer at Grupo Forno, building mobile apps, ERP systems and automations.
+I take products from design to deploy: UI/UX, APIs, integrations, servers and CI/CD.
 
-  I’m a mobile app developer with a focus on Flutter.
-Currently, I’m diving deeper into the world of UI/UX design, where I’ve been working professionally and developing my skills to craft better user experiences.
-
-I’m also a future licensed Computer Science teacher, passionate about sharing knowledge and learning even more through this pedagogical journey.
+Studying to become a licensed Computer Science teacher, and always happy to share what I learn.
 </p>
 <p align="center"> 
   When I'm not coding you'll find me drawing something
@@ -24,21 +22,23 @@ I’m also a future licensed Computer Science teacher, passionate about sharing 
  
  ```dart
 class Victoria {
-  String role = "Mobile Developer & UI/UX Designer";
+  String role = "Software Engineer & UI/UX Designer";
   String pronouns = "she/her";
-  List<String> languages = ['Dart', 'Swift', 'Python'];
+  String currently = "Building an ERP for a restaurant group";
+  List<String> languages = ['Dart', 'Swift', 'C#', 'Python'];
   Map<String, dynamic> stack = {
-    'mobile': 'Flutter',
-    'design': ['UI/UX', 'Prototyping', 'IxD'],
-    'tools': ['Figma', 'Git', 'GitHub'],
-    'backend': ['Firebase', 'Supabase'],
-    'api': ['REST'],
-    'databases': ['Firestore'],
+    'mobile': ['Flutter', 'SwiftUI'],
+    'web': ['Next.js', 'Frappe/ERPNext'],
+    'backend': ['REST APIs', 'Microservices', 'Webhooks'],
+    'databases': ['Relational (PostgreSQL, MariaDB)', 'NoSQL (Firestore)', 'Cache (Redis)', 'Object storage (Blob)'],
+    'automation': ['n8n', 'WhatsApp API', 'Meta APIs', 'AI Agents'],
+    'infra': ['VPS', 'Deploy', 'CI/CD', 'Domains & Hosting'],
+    'design': ['UI/UX', 'Prototyping', 'Figma'],
+    'data': ['Google Tag Manager', 'Google Analytics', 'Dashboards'],
+    'tools': ['Git', 'GitHub'],
   };
-  List<String> learning = ['Java', 'Spring Boot', 'Mobile UI Design'];
   String catchphrase = "Knowledge is freedom";
 }
-
 ```
 
  <div align="center">
